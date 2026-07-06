@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MindTone – Política de Privacidad</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap');
+
+    :root {
+      --fondo:       #15111F;
+      --fondo-card:  #1E1830;
+      --acento:      #E8A87C;
+      --secundario:  #C9A0DC;
+      --texto:       #EDE8F5;
+      --texto-suave: #A097B8;
+      --borde:       #2E2545;
+      --radio:       16px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--fondo);
+      color: var(--texto);
+      font-family: 'Nunito', sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      padding: 2rem 1rem 4rem;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 3rem 0 2.5rem;
+      border-bottom: 1px solid var(--borde);
+      margin-bottom: 2.5rem;
+    }
+
+    .logo-mark {
+      font-size: 2.8rem;
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--acento);
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      color: var(--texto-suave);
+      font-size: 0.95rem;
+      margin-top: 0.4rem;
+    }
+
+    /* Lang switcher */
+    .lang-switcher {
+      display: flex;
+      justify-content: center;
+      gap: 0.6rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .lang-btn {
+      background: var(--fondo-card);
+      border: 1px solid var(--borde);
+      color: var(--texto-suave);
+      border-radius: 999px;
+      padding: 0.35rem 1rem;
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.875rem;
+      cursor: pointer;
+      transition: all 0.25s;
+    }
+
+    .lang-btn:hover,
+    .lang-btn.active {
+      background: var(--acento);
+      color: var(--fondo);
+      border-color: var(--acento);
+      font-weight: 700;
+    }
+
+    /* Content sections */
+    .policy { display: none; }
+    .policy.active { display: block; }
+
+    .updated {
+      font-size: 0.85rem;
+      color: var(--texto-suave);
+      margin-bottom: 2rem;
+    }
+
+    section {
+      background: var(--fondo-card);
+      border: 1px solid var(--borde);
+      border-radius: var(--radio);
+      padding: 1.6rem 1.8rem;
+      margin-bottom: 1.2rem;
+    }
+
+    h2 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--secundario);
+      margin-bottom: 0.8rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    p { color: var(--texto-suave); margin-bottom: 0.6rem; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 0.4rem;
+    }
+
+    ul li {
+      color: var(--texto-suave);
+      padding: 0.3rem 0 0.3rem 1.4rem;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '◆';
+      position: absolute;
+      left: 0;
+      color: var(--acento);
+      font-size: 0.5rem;
+      top: 0.55rem;
+    }
+
+    a {
+      color: var(--acento);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+
+    .highlight {
+      background: rgba(232, 168, 124, 0.08);
+      border-left: 3px solid var(--acento);
+      border-radius: 0 8px 8px 0;
+      padding: 0.8rem 1rem;
+      margin-top: 0.6rem;
+      color: var(--texto);
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 3rem;
+      color: var(--texto-suave);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--borde);
+      padding-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <div class="logo-mark">🎵</div>
+    <h1>MindTone</h1>
+    <p class="subtitle">MarkTwainSys</p>
+  </header>
+
+  <div class="lang-switcher">
+    <button class="lang-btn active" onclick="setLang('es')">Español</button>
+    <button class="lang-btn" onclick="setLang('en')">English</button>
+    <button class="lang-btn" onclick="setLang('pt')">Português</button>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════════ ESPAÑOL -->
+  <div class="policy active" id="policy-es">
+    <p class="updated">Última actualización: julio de 2026</p>
+
+    <section>
+      <h2>📋 Información general</h2>
+      <p>MindTone es una aplicación de tonos binaurales desarrollada por MarkTwainSys. Esta política explica qué datos se recopilan, cómo se usan y qué derechos tenés sobre ellos.</p>
+      <div class="highlight">MindTone no recopila ni almacena ningún dato personal identificable en servidores propios.</div>
+    </section>
+
+    <section>
+      <h2>💾 Datos almacenados en tu dispositivo</h2>
+      <p>La app guarda localmente, solo en tu dispositivo, las siguientes preferencias:</p>
+      <ul>
+        <li>Preset y configuración de frecuencia seleccionados</li>
+        <li>Duración de sesión preferida</li>
+        <li>Tiempo de reproducción acumulado del día (para el límite gratuito)</li>
+        <li>Estado del desbloqueo Pro</li>
+      </ul>
+      <p>Estos datos se almacenan con Android DataStore y nunca salen de tu dispositivo.</p>
+    </section>
+
+    <section>
+      <h2>📢 Publicidad (Google AdMob)</h2>
+      <p>La versión gratuita incluye anuncios recompensados opcionales a través de Google AdMob. AdMob puede recopilar:</p>
+      <ul>
+        <li>Identificador de publicidad del dispositivo (GAID)</li>
+        <li>Dirección IP aproximada</li>
+        <li>Información sobre el dispositivo y sistema operativo</li>
+        <li>Datos de interacción con los anuncios</li>
+      </ul>
+      <p>Esta recopilación se rige por la <a href="https://policies.google.com/privacy" target="_blank">Política de Privacidad de Google</a>. Podés desactivar la publicidad personalizada desde los ajustes de tu dispositivo Android.</p>
+    </section>
+
+    <section>
+      <h2>💳 Compras integradas (Google Play Billing)</h2>
+      <p>El desbloqueo Pro se procesa íntegramente a través de Google Play. MarkTwainSys no tiene acceso ni almacena datos de pago. La gestión de compras, reembolsos y recibos corresponde a Google Play según sus propios términos.</p>
+    </section>
+
+    <section>
+      <h2>🔒 Permisos de la aplicación</h2>
+      <p>MindTone solicita únicamente los permisos necesarios para su funcionamiento:</p>
+      <ul>
+        <li><strong>FOREGROUND_SERVICE</strong> — para continuar la reproducción con la pantalla apagada</li>
+        <li><strong>INTERNET</strong> — exclusivamente para cargar anuncios de AdMob</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>👶 Menores de edad</h2>
+      <p>MindTone no está dirigida a menores de 13 años y no recopila datos de menores de forma intencional.</p>
+    </section>
+
+    <section>
+      <h2>✉️ Contacto</h2>
+      <p>Para consultas sobre privacidad, podés escribirnos a:</p>
+      <p><a href="mailto:marktwainsys@gmail.com">marktwainsys@gmail.com</a></p>
+    </section>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════════ ENGLISH -->
+  <div class="policy" id="policy-en">
+    <p class="updated">Last updated: July 2026</p>
+
+    <section>
+      <h2>📋 Overview</h2>
+      <p>MindTone is a binaural tone app developed by MarkTwainSys. This policy explains what data is collected, how it is used, and your rights regarding it.</p>
+      <div class="highlight">MindTone does not collect or store any personally identifiable data on its own servers.</div>
+    </section>
+
+    <section>
+      <h2>💾 Data stored on your device</h2>
+      <p>The app saves the following preferences locally, only on your device:</p>
+      <ul>
+        <li>Selected preset and frequency settings</li>
+        <li>Preferred session duration</li>
+        <li>Daily accumulated playback time (for the free-tier limit)</li>
+        <li>Pro unlock status</li>
+      </ul>
+      <p>This data is stored using Android DataStore and never leaves your device.</p>
+    </section>
+
+    <section>
+      <h2>📢 Advertising (Google AdMob)</h2>
+      <p>The free version includes optional rewarded ads served by Google AdMob. AdMob may collect:</p>
+      <ul>
+        <li>Device advertising identifier (GAID)</li>
+        <li>Approximate IP address</li>
+        <li>Device and operating system information</li>
+        <li>Ad interaction data</li>
+      </ul>
+      <p>This collection is governed by <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>. You can opt out of personalized ads in your Android device settings.</p>
+    </section>
+
+    <section>
+      <h2>💳 In-app purchases (Google Play Billing)</h2>
+      <p>The Pro unlock is processed entirely through Google Play. MarkTwainSys does not access or store any payment data. Purchase management, refunds, and receipts are handled by Google Play under their own terms.</p>
+    </section>
+
+    <section>
+      <h2>🔒 App permissions</h2>
+      <p>MindTone requests only the permissions required for its operation:</p>
+      <ul>
+        <li><strong>FOREGROUND_SERVICE</strong> — to continue playback with the screen off</li>
+        <li><strong>INTERNET</strong> — exclusively to load AdMob ads</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>👶 Children</h2>
+      <p>MindTone is not directed at children under 13 and does not knowingly collect data from minors.</p>
+    </section>
+
+    <section>
+      <h2>✉️ Contact</h2>
+      <p>For privacy-related inquiries, please contact us at:</p>
+      <p><a href="mailto:marktwainsys@gmail.com">marktwainsys@gmail.com</a></p>
+    </section>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════ PORTUGUÊS -->
+  <div class="policy" id="policy-pt">
+    <p class="updated">Última atualização: julho de 2026</p>
+
+    <section>
+      <h2>📋 Visão geral</h2>
+      <p>MindTone é um aplicativo de tons binaurais desenvolvido pela MarkTwainSys. Esta política explica quais dados são coletados, como são usados e quais são os seus direitos sobre eles.</p>
+      <div class="highlight">O MindTone não coleta nem armazena nenhum dado pessoal identificável em servidores próprios.</div>
+    </section>
+
+    <section>
+      <h2>💾 Dados armazenados no seu dispositivo</h2>
+      <p>O app salva localmente, apenas no seu dispositivo, as seguintes preferências:</p>
+      <ul>
+        <li>Preset e configuração de frequência selecionados</li>
+        <li>Duração de sessão preferida</li>
+        <li>Tempo de reprodução acumulado do dia (para o limite gratuito)</li>
+        <li>Status do desbloqueio Pro</li>
+      </ul>
+      <p>Esses dados são armazenados com o Android DataStore e nunca saem do seu dispositivo.</p>
+    </section>
+
+    <section>
+      <h2>📢 Publicidade (Google AdMob)</h2>
+      <p>A versão gratuita inclui anúncios recompensados opcionais fornecidos pelo Google AdMob. O AdMob pode coletar:</p>
+      <ul>
+        <li>Identificador de publicidade do dispositivo (GAID)</li>
+        <li>Endereço IP aproximado</li>
+        <li>Informações sobre o dispositivo e sistema operacional</li>
+        <li>Dados de interação com os anúncios</li>
+      </ul>
+      <p>Essa coleta é regida pela <a href="https://policies.google.com/privacy" target="_blank">Política de Privacidade do Google</a>. Você pode desativar os anúncios personalizados nas configurações do seu dispositivo Android.</p>
+    </section>
+
+    <section>
+      <h2>💳 Compras integradas (Google Play Billing)</h2>
+      <p>O desbloqueio Pro é processado inteiramente pelo Google Play. A MarkTwainSys não tem acesso nem armazena dados de pagamento. A gestão de compras, reembolsos e recibos é de responsabilidade do Google Play, de acordo com seus próprios termos.</p>
+    </section>
+
+    <section>
+      <h2>🔒 Permissões do aplicativo</h2>
+      <p>O MindTone solicita apenas as permissões necessárias para o seu funcionamento:</p>
+      <ul>
+        <li><strong>FOREGROUND_SERVICE</strong> — para continuar a reprodução com a tela desligada</li>
+        <li><strong>INTERNET</strong> — exclusivamente para carregar anúncios do AdMob</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>👶 Menores de idade</h2>
+      <p>O MindTone não é destinado a menores de 13 anos e não coleta dados de menores de forma intencional.</p>
+    </section>
+
+    <section>
+      <h2>✉️ Contato</h2>
+      <p>Para dúvidas sobre privacidade, entre em contato pelo e-mail:</p>
+      <p><a href="mailto:marktwainsys@gmail.com">marktwainsys@gmail.com</a></p>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2026 MarkTwainSys · MindTone</p>
+  </footer>
+
+</div>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.policy').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+    document.getElementById('policy-' + lang).classList.add('active');
+    event.target.classList.add('active');
+  }
+</script>
+</body>
+</html>
